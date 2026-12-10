@@ -1,5 +1,5 @@
 {% set name = "rubin-nights" %}
-{% set version = "0.19.1" %}
+{% set version = "0.19.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rubin_nights-{{ version }}.tar.gz
-  sha256: 88a5b690ee1530f799e65cc56037b7d16f5d82406427dd5939df05ec3393469a
+  sha256: 76a70b7155f7a1e3f558063d6a524512895ac5e7f4a1a0168b7ac22f2e3c4776
 
 build:
   noarch: python
